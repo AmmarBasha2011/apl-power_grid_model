@@ -1,0 +1,20 @@
+{
+  "name": "power_grid_model",
+  "package": "power-grid-model",
+  "version": "1.0.0",
+  "title": "مكتبة power_grid_model — مكتبة power_grid_model للغة APL للغة APL",
+  "description": "مكتبة power_grid_model للغة APL. كلمات عربية للغة APL تلف حزمة power_grid_model.",
+  "entry": "power_grid_model_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "power-grid-model"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "power_grid_model"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-power_grid_model"
+}
