@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة power_grid_model للغة APL
 
 مكتبة power_grid_model للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `power_grid_model`.
